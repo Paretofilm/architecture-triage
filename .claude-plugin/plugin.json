@@ -1,0 +1,8 @@
+{
+  "name": "architecture-triage",
+  "description": "Autonomous architecture problem resolution during E2E testing and development. Evaluates scope, decides approach, and fixes or escalates based on impact.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kjetil Geirbo"
+  }
+}
